@@ -23,7 +23,11 @@ pipeline {
 
         stage('Checkout') {
             steps {
+<<<<<<< HEAD
+                git url: 'https://github.com/Akii2211', branch: 'main'
+=======
                 git url: 'https://github.com/Akii2211/cdec-alpha-app-.git', branch: 'main'
+>>>>>>> 754ec7f93dcff6069d553196d931b97c493d24e2
             }
         }
 
